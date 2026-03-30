@@ -1,0 +1,56 @@
+
+<head>
+    <meta charset="UTF-8">
+    <title>Criar Local</title>
+    <link rel="stylesheet" href="cabecalho.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>CRIAR LOCAL</h2>
+
+    <div class="form-row">
+        <div class="form-group">
+            <label>Nome <span>*</span></label>
+            <input type="text" [(ngModel)]="form.nome" name="nome" placeholder="Digite o título do evento">
+        </div>
+
+        <div class="form-group">
+            <label>Telefone</label>
+            <input type="text" [(ngModel)]="form.telefone" name="telefone" placeholder="Digite o telefone">
+        </div>
+    </div>
+
+    <div class="form-group full">
+        <label>Descrição</label>
+        <input type="text" [(ngModel)]="form.descricao" name="descricao" placeholder="Digite a descrição do local">
+    </div>
+
+    <div class="form-row">
+        <div class="form-group">
+            <label>Latitude <span>*</span></label>
+            <input type="text" [(ngModel)]="form.latitude" name="latitude" placeholder="Digite a latitude">
+        </div>
+
+        <div class="form-group">
+            <label>Longitude <span>*</span></label>
+            <input type="text" [(ngModel)]="form.longitude" name="longitude" placeholder="Digite a longitude">
+        </div>
+    </div>
+
+    <div class="form-group full">
+        <label>Categoria <span>*</span></label>
+        <select [(ngModel)]="form.categoria" name="categoria">
+            <option value="">Selecione a categoria do local</option>
+            <option value="restaurante">Restaurante</option>
+            <option value="evento">Evento</option>
+            <option value="turismo">Turismo</option>
+        </select>
+    </div>
+
+    <div class="buttons">
+        <button class="cancel" (click)="cancelar()">Cancelar</button>
+        <button class="create" (click)="criar()">Criar</button>
+    </div>
+</div>
+</body>

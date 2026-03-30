@@ -1,9 +1,17 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component, NgModule, signal } from '@angular/core';
+import { Cabecalho } from './componente/cabecalho/cabecalho';
+import { FormsModule } from '@angular/forms';
 
+@NgModule({
+  imports: [
+    Cabecalho,
+    FormsModule
+  ]
+})
+export class AppModule { }
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [Cabecalho],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
